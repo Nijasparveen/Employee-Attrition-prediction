@@ -1,6 +1,6 @@
 # 🧑‍💼 Employee Attrition Prediction
 
-**Employee Attrition Prediction** is a data analytics dashboard built with **Streamlit**, powered by a **scikit-learn** logistic regression model and interactive **Plotly visualizations**, designed to analyze and predict employee turnover patterns based on job satisfaction, income, and work conditions.
+**Employee Attrition Prediction** is a data analytics dashboard built with **Streamlit**, powered by a **scikit-learn** classification models (Logistic Regression, Decision Tree, Random Forest, K-Nearest Neighbors, and Support Vector Machine) and interactive **Plotly visualizations**, designed to analyze and predict employee turnover patterns based on job satisfaction, income, and work conditions.
 
 ---
 
